@@ -58,5 +58,24 @@ header {
 #jaja:hover #ghumna {
   transform: rotate(360deg);
 }
-
+li {
+      position: relative;
+      display: inline-block;
+      cursor: pointer;
+      padding: 5px;
+    }
+    li::before {
+      content: "";
+      position: absolute;
+      bottom: 0;
+      left: 0;
+      width: 100%;
+      transform: scaleX(0);
+      height: 2px;
+      background-color: white;
+      transition: transform 0.5s ease;
+    }
+    li:hover::before {
+      transform: scaleX(1);
+    }
 
